@@ -1,13 +1,13 @@
-
+import os
 import mysql.connector as anjay
 
 # Membuat koneksi ke database
 try:
     db = anjay.connect(
-        host="localhost",
-        user="root",
-        password="",
-        database="lernen_db"
+        host=os.getenv("DB_HOST"),
+        user=os.getenv("DB_USER"),
+        password=os.getenv("DB_PASSWORD"),
+        database=os.getenv("DB_NAME")
     )
 
     print("sudah nyambung")
