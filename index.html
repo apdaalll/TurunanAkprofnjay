@@ -2,89 +2,219 @@
 <html lang="id">
     <head>
         <meta charset="UTF-8">
-        <meta property="og:title" content="Lernen"/>
-        <meta property="og:description" content="Latihan soal dan turunan mata kuliah program studi Teknik Pertanian"/>
-        <meta property="og:image" content="https://www.unpad.ac.id/wp-content/uploads/2018/04/logo-unpad1.png"/>
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta property="og:title" content="Lernen">
+        <meta property="og:description" content="Latihan soal dan turunan mata kuliah program studi Teknik Pertanian">
+        <meta property="og:image" content="https://www.unpad.ac.id/wp-content/uploads/2018/04/logo-unpad1.png">
         <title>Lernen</title>
+        <!-- Font Awesome: sumber ikon Instagram dan LinkedIn di footer (butuh internet) -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        <!-- Urutan penting: halaman.css harus sesudah style.css -->
         <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="halaman.css">
     </head>
-    
-    <body>
-        <!--header-->
-        <header id="Home">
 
-            <a href="#Home">    
+    <body>
+
+        <!-- ================= HEADER ================= -->
+        <header id="Home">
+            <a href="#Home">
                 <img src="logounpad.jpg" class="logo" alt="logo unpad" width="60" height="50">
             </a>
 
+            <!-- Kelompok kanan: ikon cari dan hamburger -->
             <div>
-                <a href="#">Masuk</a>
+                <!-- Ganti href="#" menjadi "cari.html" setelah halaman pencarian dibuat -->
+                <a href="#" class="ikon-cari" aria-label="Cari">
+                    <!-- Kaca pembesar: satu lingkaran (circle) dan satu garis gagang (path) -->
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20"/></svg>
+                </a>
+                <!-- id "Hamburger" dipakai script.js, jangan diganti tanpa mengubah JavaScript -->
                 <button id="Hamburger" aria-label="Buka menu" aria-expanded="false">☰</button>
             </div>
-            
+
             <nav id="Isihamburger">
                 <ul>
-                    <li><a href="#">Turunan</a></li>
-                    <li><a href="#">Duel</a></li>
                     <li><a href="#">Latihan</a></li>
-                    <li><a href="#">Berita</a></li>
+                    <li><a href="#">Duel</a></li>
+                    <li><a href="turunan.html">Turunan</a></li>
+                    <li><a href="#Wawasan">Wawasan</a></li>
                     <li><a href="#">Kontak Kami</a></li>
                     <li><a href="#About">Tentang Kami</a></li>
                 </ul>
             </nav>
-
-            
         </header>
 
         <main>
-            <section id="Hero">
-                <p>Belajar dan Latihan Soal</p>
-                <h1>Lernen</h1>
-                <p>Platform Turunan dan Latihan soal terkait program studi Teknik Pertanian.
-                    Platform ini diharapkan dapat membantu mahasiswa Teknik Pertanian
-                    memahami mata kuliah yang berada pada program studi tersebut.  
-                </p>
-                <a href="#">Mulai</a>
+
+            <!-- ================= PANEL BIRU + KOLOM CARI ================= -->
+            <section id="Beranda">
+                <div class="panel-biru">
+                    <!-- Mau label atau deskripsi lagi? Hapus tanda komentarnya -->
+                    <!-- <p class="label">Belajar dan Latihan Soal</p> -->
+                    <h1>Lernen</h1>
+                    <!-- <p class="pengantar">Platform Turunan dan Latihan soal terkait program studi Teknik Pertanian. Platform ini diharapkan dapat membantu mahasiswa Teknik Pertanian memahami mata kuliah yang berada pada program studi tersebut.</p> -->
+
+                    <!-- action = halaman tujuan saat tombol ditekan (nanti "cari.html")
+                         name="q" = nama data yang akan dibaca Python atau PHP -->
+                    <form class="cari-hero" action="#" method="get" role="search">
+                        <!-- Label tidak terlihat, tapi dibacakan pembaca layar -->
+                        <label for="cari-beranda" class="sr-only">Cari di Lernen</label>
+                        <!-- placeholder = teks samar di dalam kotak -->
+                        <input type="search" id="cari-beranda" name="q" placeholder="Cari mata kuliah atau materi">
+                        <button type="submit" aria-label="Cari">
+                            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20"/></svg>
+                        </button>
+                    </form>
+                </div>
             </section>
 
-            <section id="Fitur">
+            <!-- ================= FITUR: Latihan, Duel, Turunan ================= -->
+            <section id="Layanan">
                 <h2>Lihat turunan dan latihan soal gratis dan tanpa batas</h2>
-                <ul>
+
+                <ul class="daftar-fitur">
                     <li>
-                        <h3>Turunan</h3>
-                        <p>Lihat semua materi turunan dari angkatan atas.</p>
+                        <a href="#">
+                            <h3>Latihan</h3>
+                            <p>Kerjakan latihan soal tanpa batas, atur sendiri jumlah soal, waktu, dan kesulitan.</p>
+                        </a>
                     </li>
                     <li>
-                        <h3>Duel</h3>
-                        <p>Tanding menyelesaikan soal dengan orang lain.</p>
+                        <a href="#">
+                            <h3>Duel</h3>
+                            <p>Tanding menyelesaikan soal dengan orang lain.</p>
+                        </a>
                     </li>
                     <li>
-                        <h3>Latihan</h3>
-                        <p>Kerjakan latihan soal tanpa batas, atur sendiri jumlah soal, waktu, dan kesulitan.</p>
+                        <a href="turunan.html">
+                            <h3>Turunan</h3>
+                            <p>Lihat semua materi turunan dari angkatan atas.</p>
+                        </a>
+
+                        <!-- ===== Mata kuliah yang difiturkan =====
+                             Ditaruh di luar tag a di atas, karena link tidak boleh ada di dalam link -->
+                        <div class="geser-wadah">
+                            <!-- Tombol panah: hanya tampil di layar lebar, fungsinya belum dibuat -->
+                            <button type="button" class="panah panah-kiri" aria-label="Mata kuliah sebelumnya">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+                            </button>
+
+                            <!-- Satu li = satu kartu. Salin li untuk menambah kartu. -->
+                            <ul class="daftar-kartu geser-matkul" id="GeserMatkul">
+                                <li>
+                                    <a href="turunan-matkul.html">
+                                        <h3>Kalkulus</h3>
+                                        <p class="meta">12 berkas dari 3 angkatan</p>
+                                    </a>
+                                </li>
+                                <!-- Kartu lain masih "#" karena halaman mata kuliahnya belum ada -->
+                                <li>
+                                    <a href="#">
+                                        <h3>Fisika Dasar</h3>
+                                        <p class="meta">8 berkas dari 3 angkatan</p>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <h3>Pemrograman Komputer</h3>
+                                        <p class="meta">5 berkas dari 2 angkatan</p>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <h3>Mekanika Fluida</h3>
+                                        <p class="meta">3 berkas dari 1 angkatan</p>
+                                    </a>
+                                </li>
+                            </ul>
+
+                            <button type="button" class="panah panah-kanan" aria-label="Mata kuliah berikutnya">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+                            </button>
+                        </div>
+
+                        <p class="lihat-kanan"><a href="turunan.html">Lihat semua turunan</a></p>
                     </li>
                 </ul>
             </section>
 
-            <section id="About">
-                <h2>Tentang Kami</h2>
-                <p>Teknik Pertanian dan Biosistem Universitas Padjadjaran didirikan pada tahun 2005.
-                    Program studi ini mempelajari mata kuliah keteknikan yang dapat diimplementasikan pada pertanian modern.
-                </p>    
-            </section>
+            <!-- ================= WAWASAN ================= -->
+            <section id="Wawasan">
+                <h2>Wawasan</h2>
+                <p class="pengantar">Cerita dan pengetahuan umum untuk menambah wawasan, dari sejarah sampai lahirnya ilmu pengetahuan.</p>
 
-            <!-- <search>
-                <input type="text" placeholder="Cari Matkul, Catatan, Tugas..." name="search">
-                <button type="submit">Search</button>
-            </search> -->
+                <ul class="kartu-wawasan">
+                    <!-- ===== SATU KARTU: salin dari <li> sampai </li> ===== -->
+                    <li>
+                        <a href="#">
+                            <!-- Ganti src dengan gambarmu, dan isi alt dengan deskripsi gambar -->
+                            <img src="gambar/ethzurich.jpg" alt="Deskripsi singkat gambar" width="640" height="400">
+                            <div class="isi-kartu">
+                                <p class="label">Sejarah</p>
+                                <h3>Judul artikel pertama</h3>
+                                <p class="meta">5 menit baca, <time datetime="2026-12-26">26 Des 2026</time></p>
+                                <p class="ringkasan">Tulis dua sampai tiga kalimat pembuka dengan kata-katamu sendiri.</p>
+                                <p class="baca">Baca selengkapnya</p>
+                            </div>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <img src="gambar/ethzurich.jpg" alt="Deskripsi singkat gambar" width="640" height="400">
+                            <div class="isi-kartu">
+                                <p class="label">Matematika</p>
+                                <h3>Judul artikel kedua</h3>
+                                <p class="meta">5 menit baca, <time datetime="2026-12-26">26 Des 2026</time></p>
+                                <p class="ringkasan">Tulis dua sampai tiga kalimat pembuka dengan kata-katamu sendiri.</p>
+                                <p class="baca">Baca selengkapnya</p>
+                            </div>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <img src="gambar/ethzurich.jpg" alt="Deskripsi singkat gambar" width="640" height="400">
+                            <div class="isi-kartu">
+                                <p class="label">Sains</p>
+                                <h3>Judul artikel ketiga</h3>
+                                <p class="meta">5 menit baca, <time datetime="2026-12-26">26 Des 2026</time></p>
+                                <p class="ringkasan">Tulis dua sampai tiga kalimat pembuka dengan kata-katamu sendiri.</p>
+                                <p class="baca">Baca selengkapnya</p>
+                            </div>
+                        </a>
+                    </li>
+                </ul>
+
+                <p class="lihat-semua"><a href="#" class="tombol">Lihat semua wawasan</a></p>
+            </section>
         </main>
 
-        <footer>
-            <div>
-                <a href="https://www.instagram.com/akprofound__?rpxt=MWJscmtwOHN4cm05bg==">Instagram</a>
-            </div>
+        <!-- ================= FOOTER: Tentang Kami dan kontak ================= -->
+        <!-- id="About" membuat menu "Tentang Kami" meloncat ke sini -->
+        <footer id="About">
+            <h2>Tentang Kami</h2>
+            <p class="pengantar">Teknik Pertanian dan Biosistem Universitas Padjadjaran didirikan pada tahun 2005. Program studi ini mempelajari mata kuliah keteknikan yang dapat diimplementasikan pada pertanian modern.</p>
+
+            <ul class="kontak">
+                <li>
+                    <!-- aria-label = nama link, karena isinya hanya ikon
+                         target="_blank" = buka di tab baru -->
+                    <a href="https://www.instagram.com/akprofound__?rpxt=MWJscmtwOHN4cm05bg==" aria-label="Instagram" target="_blank" rel="noopener">
+                        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                    </a>
+                </li>
+                <li>
+                    <!-- Ganti # dengan alamat LinkedIn -->
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                    </a>
+                </li>
+            </ul>
+
+            <p>Materi hanya untuk keperluan belajar. Hak cipta milik penyusunnya.</p>
             <p>&copy; 2026 apdaalll</p>
         </footer>
+
         <script src="script.js"></script>
     </body>
 </html>

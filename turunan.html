@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Turunan | Lernen</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="halaman.css">
+    </head>
+
+    <body>
+        <!--header (sama dengan Home, hanya alamat link yang disesuaikan)-->
+        <header id="Home">
+
+            <a href="index.html">
+                <img src="logounpad.jpg" class="logo" alt="logo unpad" width="60" height="50">
+            </a>
+
+            <div>
+                <a href="#" class="ikon-cari" aria-label="Cari">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20"/></svg>
+                </a>
+                <button id="Hamburger" aria-label="Buka menu" aria-expanded="false">☰</button>
+            </div>
+
+            <nav id="Isihamburger">
+                <ul>
+                    <li><a href="#">Latihan</a></li>
+                    <li><a href="#">Duel</a></li>
+                    <li><a href="turunan.html" aria-current="page">Turunan</a></li>
+                    <li><a href="index.html#Wawasan">Wawasan</a></li>
+                    <li><a href="#">Kontak Kami</a></li>
+                    <li><a href="#About">Tentang Kami</a></li>
+                </ul>
+            </nav>
+
+        </header>
+
+        <main>
+            <section id="JudulHalaman">
+                <h1>Turunan</h1>
+                <p class="pengantar">Catatan, slide, tugas, dan soal ujian dari angkatan sebelumnya, dikelompokkan per mata kuliah.</p>
+            </section>
+
+            <section id="Cari">
+                <form class="form-cari" action="turunan.html" method="get">
+                    <div class="kolom kolom-lebar">
+                        <label for="kata-kunci">Cari mata kuliah atau berkas</label>
+                        <input type="search" id="kata-kunci" name="q" placeholder="Contoh: kalkulus, fluida">
+                    </div>
+                    <div class="kolom">
+                        <label for="semester">Semester</label>
+                        <select id="semester" name="semester">
+                            <option value="">Semua semester</option>
+                            <option value="1">Semester 1</option>
+                            <option value="2">Semester 2</option>
+                            <option value="3">Semester 3</option>
+                            <option value="4">Semester 4</option>
+                            <option value="5">Semester 5</option>
+                            <option value="6">Semester 6</option>
+                            <option value="7">Semester 7</option>
+                            <option value="8">Semester 8</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="tombol">Cari</button>
+                </form>
+            </section>
+
+            <section id="Matkul">
+                <h2>Mata kuliah</h2>
+                <!-- Data di bawah hanya contoh. Nanti diganti data dari database. -->
+                <ul class="daftar-kartu">
+                    <li>
+                        <a href="turunan-matkul.html">
+                            <h3>Kalkulus</h3>
+                            <p class="meta">12 berkas dari 3 angkatan</p>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="turunan-matkul.html">
+                            <h3>Fisika Dasar</h3>
+                            <p class="meta">8 berkas dari 3 angkatan</p>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="turunan-matkul.html">
+                            <h3>Pemrograman Komputer</h3>
+                            <p class="meta">5 berkas dari 2 angkatan</p>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="turunan-matkul.html">
+                            <h3>Mekanika Fluida</h3>
+                            <p class="meta">3 berkas dari 1 angkatan</p>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="turunan-matkul.html">
+                            <h3>Statistika</h3>
+                            <p class="meta">6 berkas dari 2 angkatan</p>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="turunan-matkul.html">
+                            <h3>Kimia Dasar</h3>
+                            <p class="meta">4 berkas dari 2 angkatan</p>
+                        </a>
+                    </li>
+                </ul>
+
+                <p class="catatan">Berkas hanya untuk keperluan belajar. Hak cipta materi tetap milik penyusunnya. Ada berkas yang perlu diperbaiki atau dihapus? <a href="#">Hubungi admin</a>.</p>
+            </section>
+        </main>
+
+        <footer id="About">
+            <h2>Tentang Kami</h2>
+            <p class="pengantar">Teknik Pertanian dan Biosistem Universitas Padjadjaran didirikan pada tahun 2005. Program studi ini mempelajari mata kuliah keteknikan yang dapat diimplementasikan pada pertanian modern.</p>
+
+            <ul class="kontak">
+                <li>
+                    <!-- aria-label = nama link, karena isinya hanya ikon
+                         target="_blank" = buka di tab baru -->
+                    <a href="https://www.instagram.com/akprofound__?rpxt=MWJscmtwOHN4cm05bg==" aria-label="Instagram" target="_blank" rel="noopener">
+                        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                    </a>
+                </li>
+                <li>
+                    <!-- Ganti # dengan alamat LinkedIn -->
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                    </a>
+                </li>
+            </ul>
+
+            <p>Materi hanya untuk keperluan belajar. Hak cipta milik penyusunnya.</p>
+            <p>&copy; 2026 apdaalll</p>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>

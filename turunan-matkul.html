@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Kalkulus | Turunan | Lernen</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="halaman.css">
+    </head>
+
+    <body>
+        <!--header (sama dengan Home, hanya alamat link yang disesuaikan)-->
+        <header id="Home">
+
+            <a href="index.html">
+                <img src="logounpad.jpg" class="logo" alt="logo unpad" width="60" height="50">
+            </a>
+
+            <div>
+                <a href="#" class="ikon-cari" aria-label="Cari">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20"/></svg>
+                </a>
+                <button id="Hamburger" aria-label="Buka menu" aria-expanded="false">☰</button>
+            </div>
+
+            <nav id="Isihamburger">
+                <ul>
+                    <li><a href="#">Latihan</a></li>
+                    <li><a href="#">Duel</a></li>
+                    <li><a href="turunan.html" aria-current="page">Turunan</a></li>
+                    <li><a href="index.html#Wawasan">Wawasan</a></li>
+                    <li><a href="#">Kontak Kami</a></li>
+                    <li><a href="#About">Tentang Kami</a></li>
+                </ul>
+            </nav>
+
+        </header>
+
+        <main>
+            <section id="JudulMatkul">
+                <!-- Jejak halaman memakai p, bukan nav, karena style.css menyembunyikan semua tag nav -->
+                <p class="remah"><a href="turunan.html">Turunan</a> / Kalkulus</p>
+                <p class="label">Semester 1</p>
+                <h1>Kalkulus</h1>
+                <p class="pengantar">Berkas dari 3 angkatan. Pilih angkatan untuk melihat isinya.</p>
+            </section>
+
+            <section id="Cari">
+                <form class="form-cari" action="turunan-matkul.html" method="get">
+                    <div class="kolom kolom-lebar">
+                        <label for="kata-kunci">Cari di mata kuliah ini</label>
+                        <input type="search" id="kata-kunci" name="q" placeholder="Contoh: integral, UTS">
+                    </div>
+                    <div class="kolom">
+                        <label for="jenis">Jenis berkas</label>
+                        <select id="jenis" name="jenis">
+                            <option value="">Semua jenis</option>
+                            <option value="catatan">Catatan</option>
+                            <option value="slide">Slide kuliah</option>
+                            <option value="tugas">Tugas</option>
+                            <option value="ujian">Soal UTS dan UAS</option>
+                            <option value="praktikum">Laporan praktikum</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="tombol">Cari</button>
+                </form>
+            </section>
+
+            <section id="Berkas">
+                <h2>Berkas per angkatan</h2>
+                <!-- Data di bawah hanya contoh. Nanti diganti data dari database. -->
+
+                <details class="angkatan" open>
+                    <summary>
+                        <span>Angkatan 2025</span>
+                        <span class="meta">3 berkas</span>
+                    </summary>
+                    <ul class="berkas">
+                        <li>
+                            <a href="#">Catatan Kuliah Minggu 1 sampai 7</a>
+                            <p class="meta">Catatan, PDF, <time datetime="2026-03-14">14 Mar 2026</time></p>
+                        </li>
+                        <li>
+                            <a href="#">Slide Kuliah Minggu 1</a>
+                            <p class="meta">Slide, PDF, <time datetime="2026-03-14">14 Mar 2026</time></p>
+                        </li>
+                        <li>
+                            <a href="#">Soal UTS 2025</a>
+                            <p class="meta">UTS, PDF, <time datetime="2026-04-02">2 Apr 2026</time></p>
+                        </li>
+                    </ul>
+                </details>
+
+                <details class="angkatan">
+                    <summary>
+                        <span>Angkatan 2024</span>
+                        <span class="meta">2 berkas</span>
+                    </summary>
+                    <ul class="berkas">
+                        <li>
+                            <a href="#">Catatan Kuliah Lengkap</a>
+                            <p class="meta">Catatan, PDF, <time datetime="2025-12-20">20 Des 2025</time></p>
+                        </li>
+                        <li>
+                            <a href="#">Soal UAS 2024</a>
+                            <p class="meta">UAS, PDF, <time datetime="2025-12-20">20 Des 2025</time></p>
+                        </li>
+                    </ul>
+                </details>
+
+                <details class="angkatan">
+                    <summary>
+                        <span>Angkatan 2023</span>
+                        <span class="meta">1 berkas</span>
+                    </summary>
+                    <ul class="berkas">
+                        <li>
+                            <a href="#">Rangkuman Rumus Turunan dan Integral</a>
+                            <p class="meta">Catatan, PDF, <time datetime="2025-06-11">11 Jun 2025</time></p>
+                        </li>
+                    </ul>
+                </details>
+
+                <p class="catatan">Berkas hanya untuk keperluan belajar. Hak cipta materi tetap milik penyusunnya. Ada berkas yang perlu diperbaiki atau dihapus? <a href="#">Hubungi admin</a>.</p>
+            </section>
+        </main>
+
+        <footer id="About">
+            <h2>Tentang Kami</h2>
+            <p class="pengantar">Teknik Pertanian dan Biosistem Universitas Padjadjaran didirikan pada tahun 2005. Program studi ini mempelajari mata kuliah keteknikan yang dapat diimplementasikan pada pertanian modern.</p>
+
+            <ul class="kontak">
+                <li>
+                    <!-- aria-label = nama link, karena isinya hanya ikon
+                         target="_blank" = buka di tab baru -->
+                    <a href="https://www.instagram.com/akprofound__?rpxt=MWJscmtwOHN4cm05bg==" aria-label="Instagram" target="_blank" rel="noopener">
+                        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                    </a>
+                </li>
+                <li>
+                    <!-- Ganti # dengan alamat LinkedIn -->
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                    </a>
+                </li>
+            </ul>
+
+            <p>Materi hanya untuk keperluan belajar. Hak cipta milik penyusunnya.</p>
+            <p>&copy; 2026 apdaalll</p>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
